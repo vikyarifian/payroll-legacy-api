@@ -1,0 +1,1 @@
+package com.example.payrolllegacyapi.repository;import com.example.payrolllegacyapi.model.PayrollPeriod;import org.springframework.data.jpa.repository.JpaRepository;import org.springframework.stereotype.Repository;@Repositorypublic interface PayrollPeriodRepository extends JpaRepository<PayrollPeriod, Integer> {    PayrollPeriod findByBulanAndTahun(Integer bulan, Integer tahun);}
