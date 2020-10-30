@@ -6,12 +6,9 @@ import javax.persistence.GeneratedValue;
 import javax.persistence.GenerationType;
 import javax.persistence.Id;
 import javax.persistence.Table;
-import javax.persistence.UniqueConstraint;
 
 @Entity
-@Table(name = "tb_payroll_period", uniqueConstraints = {
-    @UniqueConstraint(columnNames = {"bulan", "tahun"})
-})
+@Table(name = "tb_payroll_period")
 public class PayrollPeriod {
 
     @Id
